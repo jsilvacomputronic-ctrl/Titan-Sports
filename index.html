@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Titan Sports | Domina el Juego</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;700&display=swap');
+        
+        body { font-family: 'Inter', sans-serif; }
+        .font-titan { font-family: 'Bebas Neue', cursive; }
+        
+        .hero-gradient {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                        url('https://images.unsplash.com/photo-1518605336397-90db35f59991?auto=format&fit=crop&q=80&w=1470');
+            background-size: cover;
+            background-position: center;
+        }
+
+        .product-card:hover img { transform: scale(1.1); }
+    </style>
+</head>
+<body class="bg-gray-50">
+
+    <nav class="bg-black text-white py-4 px-6 sticky top-0 z-50 shadow-xl">
+        <div class="container mx-auto flex justify-between items-center">
+            <h1 class="text-4xl font-titan tracking-widest text-yellow-500">TITAN SPORTS</h1>
+            <div class="hidden md:flex space-x-8 font-bold uppercase text-sm">
+                <a href="#" class="hover:text-yellow-500 transition">Inicio</a>
+                <a href="#" class="hover:text-yellow-500 transition">Fútbol</a>
+                <a href="#" class="hover:text-yellow-500 transition">Básquet</a>
+                <a href="#" class="hover:text-yellow-500 transition">Vóley</a>
+            </div>
+            <div class="flex items-center space-x-5">
+                <i class="fa-solid fa-magnifying-glass cursor-pointer hover:text-yellow-500"></i>
+                <div class="relative">
+                    <i class="fa-solid fa-cart-shopping cursor-pointer hover:text-yellow-500 text-xl"></i>
+                    <span class="absolute -top-2 -right-2 bg-yellow-500 text-black text-xs font-bold px-1.5 rounded-full">3</span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero-gradient h-[500px] flex items-center justify-center text-center text-white px-4">
+        <div>
+            <h2 class="text-6xl md:text-8xl font-titan mb-4 italic">EL PODER EN TUS MANOS</h2>
+            <p class="text-xl mb-8 font-light max-w-2xl mx-auto uppercase tracking-widest">Balones profesionales para los que no aceptan la derrota.</p>
+            <button class="bg-yellow-500 text-black px-10 py-4 font-bold uppercase hover:bg-white transition-all transform hover:-translate-y-1"> Ver Colección </button>
+        </div>
+    </header>
+
+    <section class="container mx-auto py-16 px-6">
+        <div class="flex justify-between items-end mb-12 border-l-8 border-yellow-500 pl-6">
+            <div>
+                <h3 class="text-4xl font-titan italic">PRODUCTOS DESTACADOS</h3>
+                <p class="text-gray-500">Equipamiento de élite para cada disciplina.</p>
+            </div>
+            <span class="text-yellow-600 font-bold cursor-pointer hover:underline">Ver todos &rarr;</span>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+            
+            <div class="product-card group bg-white shadow-lg rounded-xl overflow-hidden transition-all duration-300">
+                <div class="relative h-64 overflow-hidden bg-gray-200">
+                    <div class="absolute top-4 left-4 bg-red-600 text-white px-3 py-1 text-xs font-bold z-10">-20% OFF</div>
+                    <img src="https://images.unsplash.com/photo-1518002171953-a080ee817e1f?auto=format&fit=crop&q=80&w=800" alt="Balon Futbol" class="w-full h-full object-cover transition-transform duration-500">
+                </div>
+                <div class="p-6">
+                    <p class="text-xs text-gray-400 font-bold uppercase mb-2">Fútbol Profesional</p>
+                    <h4 class="text-xl font-bold mb-2 uppercase">Astro Glide X1</h4>
+                    <div class="flex items-center space-x-2">
+                        <span class="text-2xl font-black text-gray-900">S/ 120.00</span>
+                        <span class="text-sm text-gray-400 line-through">S/ 150.00</span>
+                    </div>
+                    <button class="w-full mt-6 py-3 bg-black text-white font-bold hover:bg-yellow-500 hover:text-black transition uppercase text-sm">Añadir al carrito</button>
+                </div>
+            </div>
+
+            <div class="product-card group bg-white shadow-lg rounded-xl overflow-hidden transition-all duration-300 border-2 border-transparent hover:border-yellow-500">
+                <div class="relative h-64 overflow-hidden bg-gray-200">
+                    <img src="https://images.unsplash.com/photo-1519861155730-0b5fbd0dd899?auto=format&fit=crop&q=80&w=800" alt="Balon Basquet" class="w-full h-full object-cover transition-transform duration-500">
+                </div>
+                <div class="p-6">
+                    <p class="text-xs text-gray-400 font-bold uppercase mb-2">Básquet / Indoor</p>
+                    <h4 class="text-xl font-bold mb-2 uppercase">Titan Grip 7.0</h4>
+                    <span class="text-2xl font-black text-gray-900">S/ 185.00</span>
+                    <button class="w-full mt-6 py-3 bg-black text-white font-bold hover:bg-yellow-500 hover:text-black transition uppercase text-sm">Añadir al carrito</button>
+                </div>
+            </div>
+
+            <div class="product-card group bg-white shadow-lg rounded-xl overflow-hidden transition-all duration-300">
+                <div class="relative h-64 overflow-hidden bg-gray-200">
+                    <div class="absolute top-4 left-4 bg-black text-white px-3 py-1 text-xs font-bold z-10">NUEVO</div>
+                    <img src="https://images.unsplash.com/photo-1592656094267-764a4515957e?auto=format&fit=crop&q=80&w=800" alt="Balon Voley" class="w-full h-full object-cover transition-transform duration-500">
+                </div>
+                <div class="p-6">
+                    <p class="text-xs text-gray-400 font-bold uppercase mb-2">Voleibol</p>
+                    <h4 class="text-xl font-bold mb-2 uppercase">Mikaza SoftTouch</h4>
+                    <span class="text-2xl font-black text-gray-900">S/ 95.00</span>
+                    <button class="w-full mt-6 py-3 bg-black text-white font-bold hover:bg-yellow-500 hover:text-black transition uppercase text-sm">Añadir al carrito</button>
+                </div>
+            </div>
+
+            <div class="product-card group bg-white shadow-lg rounded-xl overflow-hidden transition-all duration-300">
+                <div class="relative h-64 overflow-hidden bg-gray-200">
+                    <div class="absolute top-4 left-4 bg-red-600 text-white px-3 py-1 text-xs font-bold z-10">LIQUIDACIÓN</div>
+                    <img src="https://images.unsplash.com/photo-1566577739112-5180d4bf9390?auto=format&fit=crop&q=80&w=800" alt="Balon Americano" class="w-full h-full object-cover transition-transform duration-500">
+                </div>
+                <div class="p-6">
+                    <p class="text-xs text-gray-400 font-bold uppercase mb-2">Fútbol Americano</p>
+                    <h4 class="text-xl font-bold mb-2 uppercase">Iron Grip Leather</h4>
+                    <div class="flex items-center space-x-2">
+                        <span class="text-2xl font-black text-gray-900">S/ 140.00</span>
+                        <span class="text-sm text-gray-400 line-through">S/ 210.00</span>
+                    </div>
+                    <button class="w-full mt-6 py-3 bg-black text-white font-bold hover:bg-yellow-500 hover:text-black transition uppercase text-sm">Añadir al carrito</button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer class="bg-black text-white py-12 px-6">
+        <div class="container mx-auto grid grid-cols-1 md:grid-cols-3 gap-12 text-center md:text-left">
+            <div>
+                <h5 class="text-3xl font-titan text-yellow-500 mb-
